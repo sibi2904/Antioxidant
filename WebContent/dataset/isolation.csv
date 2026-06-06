@@ -1,0 +1,11 @@
+Id,extration method,antioxidant yield,solvent used,Extraction Temperature,Extract time,pH value,particle size,moisture content,total phenolic
+101,Soxhlet Extraction,15.3,Ethanol,65,6,4.5,0.5,5.2,295
+102,Supercritical CO2,24.7,Carbon Dioxide,35,5,5.2,0.3,3.8,195
+103,Ultrasound-Assisted,12.8,Methanol,45,4,4.8,0.7,6.1,160
+104,Maceration,18.5,Water,25,8,3.9,0.4,4.9,135
+105,Microwave-Assisted,20.1,Ethanol,60,3,4.4,0.6,5.5,145
+106,Soxhlet Extraction,22.6,Acetone,70,7,4.7,0.8,6.5,165
+107,Stirring,14.9,Ethanol,40,6,4.2,0.5,5.8,245
+108,Enzyme-Assisted,16.2,Hexane,55,5,4.9,0.4,4.6,285
+109,Soxhlet Extraction,19.8,Chloroform,80,8,4.6,0.9,7.2,185
+110,Ultrasonic-Assisted,17.4,Methanol,30,4,4.3,0.3,4.1,270
